@@ -1,9 +1,9 @@
-Welcome to the Global-Goods-Index wiki!
+# Welcome to the Global-Goods-Index wiki!
 
 - data flow: https://app.diagrams.net/ 
 - project structure (MVC patern)
 
-Data structure/explanation of methods 
+# Data structure/explanation of methods 
 - web-scrapping : FetchDATA 
 - theme: MenuThemeSwitcherController, ThemeManager
 - storing: CSVWriter
