@@ -4,6 +4,7 @@
 - project structure (MVC patern)
 
 # Data structure/explanation of methods 
+
 ### - web-scrapping : FetchDATA 
 ### - theme: MenuThemeSwitcherController, ThemeManager
 ### - storing: CSVWriter
