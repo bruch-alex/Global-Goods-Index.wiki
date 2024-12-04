@@ -5,8 +5,9 @@
 
 # Data structure/explanation of methods 
    ### - web-scrapping : FetchDATA 
-- theme: MenuThemeSwitcherController, ThemeManager
-- storing: CSVWriter
+
+###    - theme: MenuThemeSwitcherController, ThemeManager
+### - storing: CSVWriter
 - user-preference
 - about
 - dispalyData: BarChartController(fxml screenshot)
