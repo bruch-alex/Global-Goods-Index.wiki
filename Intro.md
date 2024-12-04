@@ -17,3 +17,7 @@ ____
 ### - ProductListController & CountryListController & CheckBoxFactory(fxml screenshot)
 ### - App + launcher + pom.xml 
 ### - models : ULM diagrams
+
+---- ??
+- MenuBarController (fxml)
+- main.fxml
