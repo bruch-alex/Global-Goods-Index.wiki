@@ -1,7 +1,7 @@
 # Welcome to the Global-Goods-Index wiki!
 
 - data flow: https://app.diagrams.net/ 
-- project structure (MVC patern)
+- project structure (MVC patern): https://www.geeksforgeeks.org/mvc-design-pattern/#components-of-the-mvc-design-pattern
 
 # Data structure/explanation of methods 
 
