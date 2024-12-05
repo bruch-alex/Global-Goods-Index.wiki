@@ -25,6 +25,6 @@ Welcome to the Global-Goods-Index wiki!
 - [FetchData](https://github.com/bruch-alex/Global-Goods-Index/wiki/FetchData-Class)
 - [CSVWriter](https://github.com/bruch-alex/Global-Goods-Index/wiki/CSVWriter-Class)
 - [CSVReader]
-- [L10N]
+- [L10N](https://github.com/bruch-alex/Global-Goods-Index/wiki/Localization)
 - [UserPreferencesManager](https://github.com/bruch-alex/Global-Goods-Index/wiki/UserPreferencesManager-Class)
 - [ThemeManager](https://github.com/bruch-alex/Global-Goods-Index/wiki/ThemeManager-Class)
