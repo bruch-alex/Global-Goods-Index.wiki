@@ -1,1 +1,0 @@
-[FetchDataClass](https://github.com/bruch-alex/Global-Goods-Index/wiki/FetchData-Class)
