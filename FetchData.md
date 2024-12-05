@@ -3,7 +3,7 @@
 The ```FetchData``` class is part of the ```services``` package ```(package org.example.globalgoodsindex.services) ```and is
 responsible for scraping data from external source:  [Numbeo](https://www.numbeo.com/cost-of-living/) - a website that
 provides cost-of-living information. It contains methods to scrape salary data and product price data for different
-countries. These methods use ```Jsoup``` for HTML parsing and data extraction.
+countries. These methods use [Jsoup](https://www.zenrows.com/blog/java-html-parser-jsoup#install-jsoup) for HTML parsing and data extraction.
 
 The class provides static methods that return the scraped data in well-structured formats, ready for further processing
 or display in the application.
