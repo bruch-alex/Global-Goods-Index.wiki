@@ -9,7 +9,7 @@
 - [CountryListController](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory))
 - [ProductListController](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory))
 - [LanguageSelectorController]
-- [MenuBarController]
+- [MenuBarController](https://github.com/bruch-alex/Global-Goods-Index/wiki/MenuBarController-Class)
 
 ## Models
 
