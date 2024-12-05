@@ -7,7 +7,7 @@ Welcome to the Global-Goods-Index wiki!
 - [AboutSectionController](https://github.com/bruch-alex/Global-Goods-Index/wiki/AboutSectionController-Class)
 - [BarChartController]
 - [ThemeSwitcherController](https://github.com/bruch-alex/Global-Goods-Index/wiki/ThemeSwitcherController)
-- [CheckBoxFactory]
+- [CheckBoxFactory](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory)#checkboxfactory)
 - [CountryListController]
 - [ProductListController]
 - [LanguageSelectorController]
