@@ -8,21 +8,21 @@
 - [CheckBoxFactory](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory)#checkboxfactory)
 - [CountryListController](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory))
 - [ProductListController](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory))
-- [LanguageSelectorController]
+- LanguageSelectorController
 - [MenuBarController](https://github.com/bruch-alex/Global-Goods-Index/wiki/MenuBarController-Class)
 
 ## Models
 
-- [Salary]
-- [Products]
-- [DataHandler]
-- [Goods]
+- Salary
+- Products
+- DataHandler
+- Goods
 
 ## Services
 
 - [FetchData](https://github.com/bruch-alex/Global-Goods-Index/wiki/FetchData-Class)
 - [CSVWriter](https://github.com/bruch-alex/Global-Goods-Index/wiki/CSVWriter-Class)
-- [CSVReader]
+- CSVReader
 - [L10N](https://github.com/bruch-alex/Global-Goods-Index/wiki/Localization)
 - [UserPreferencesManager](https://github.com/bruch-alex/Global-Goods-Index/wiki/UserPreferencesManager-Class)
 - [ThemeManager](https://github.com/bruch-alex/Global-Goods-Index/wiki/ThemeManager-Class)
