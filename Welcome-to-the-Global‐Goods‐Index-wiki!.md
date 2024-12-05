@@ -1,5 +1,3 @@
-Welcome to the Global-Goods-Index wiki!
-
 # Project Structure
 
 ## Controllers
