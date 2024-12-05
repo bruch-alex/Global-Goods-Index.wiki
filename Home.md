@@ -8,8 +8,8 @@ Welcome to the Global-Goods-Index wiki!
 - [BarChartController]
 - [ThemeSwitcherController](https://github.com/bruch-alex/Global-Goods-Index/wiki/ThemeSwitcherController)
 - [CheckBoxFactory](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory)#checkboxfactory)
-- [CountryListController]
-- [ProductListController]
+- [CountryListController](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory))
+- [ProductListController](https://github.com/bruch-alex/Global-Goods-Index/wiki/Country%E2%80%90-Product-list-Controllers-(and-factory))
 - [LanguageSelectorController]
 - [MenuBarController]
 
