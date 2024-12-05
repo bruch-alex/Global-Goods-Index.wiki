@@ -14,7 +14,7 @@ We extract version of each dependency into a property:
 </properties>
 ```
 
-So when we are declaring a dependency we just need to put property name with $ sign into `<version>` section:
+So when we are declaring a dependency we just need to put property name with `$` sign into `<version>` section:
 
 ```xml
  <dependency>
