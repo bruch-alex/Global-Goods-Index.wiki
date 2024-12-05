@@ -1,5 +1,3 @@
-# FetchData Class
-
 The ```FetchData``` class is part of the ```services``` package ```(package org.example.globalgoodsindex.services) ```and is
 responsible for scraping data from external source:  [Numbeo](https://www.numbeo.com/cost-of-living/) - a website that
 provides cost-of-living information. It contains methods to scrape salary data and product price data for different
