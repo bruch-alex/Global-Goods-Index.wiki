@@ -11,7 +11,9 @@
 - LanguageSelectorController
 - [MenuBarController](https://github.com/bruch-alex/Global-Goods-Index/wiki/MenuBarController-Class)
 
-## [Models](https://github.com/bruch-alex/Global-Goods-Index/wiki/UML-diagram)
+## Models
+
+[***ULM Diagrams***](https://github.com/bruch-alex/Global-Goods-Index/wiki/UML-diagram)
 
 - Salary
 - Products
