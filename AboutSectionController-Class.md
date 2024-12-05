@@ -7,7 +7,7 @@ layouts for organizing and styling the content.
 
 ## FXML
 
-<img src="assets/aboutSectionController.png" alt="" width="750"/>
+<img alt="aboutSectionController" src="https://github.com/user-attachments/assets/c97fc036-031e-43a5-8aec-1e613c10ad0f">
 
 ## JavaFX Components Used:
 
