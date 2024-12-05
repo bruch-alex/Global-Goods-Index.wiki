@@ -5,8 +5,8 @@ Welcome to the Global-Goods-Index wiki!
 ## Controllers
 
 - [AboutSectionController](https://github.com/bruch-alex/Global-Goods-Index/wiki/AboutSectionController-Class)
-- [BarChartController](BarChartController.md)
-- [ThemeSwitcherController](ThemeSwitcherController.md)
+- [BarChartController]()
+- [ThemeSwitcherController](https://github.com/bruch-alex/Global-Goods-Index/wiki/ThemeManager-Class)
 - [CheckBoxFactory]
 - [CountryListController]
 - [ProductListController]
@@ -22,9 +22,9 @@ Welcome to the Global-Goods-Index wiki!
 
 ## Services
 
-- [FetchData](Fetch-data.md)
-- [CSVWriter](CSVWriter.md)
+- [FetchData](https://github.com/bruch-alex/Global-Goods-Index/wiki/FetchData-Class)
+- [CSVWriter](https://github.com/bruch-alex/Global-Goods-Index/wiki/CSVWriter-Class)
 - [CSVReader]
 - [L10N]
-- [UserPreferencesManager](User-preferences-manager.md)
-- [ThemeManager](Theme-manager.md)
+- [UserPreferencesManager](https://github.com/bruch-alex/Global-Goods-Index/wiki/UserPreferencesManager-Class)
+- [ThemeManager](https://github.com/bruch-alex/Global-Goods-Index/wiki/ThemeManager-Class)
