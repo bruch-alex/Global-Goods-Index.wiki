@@ -1,4 +1,6 @@
-Each instance of `Entry` ()
+# Localization process
+
+`Entry` class has `StringProperty name` for displayed name. We create Binding in a Constructor with help of L10N class; 
 
 # L10N class
 
@@ -8,25 +10,8 @@ The L10N class provides utility methods for handling localization (L10N) in a Ja
 
 ## Key Methods
 
-**get(String key)**
+**get(String key)** : Returns translation for provided `key`
 
-**Purpose:**
+**createStringBinding** : Creates a StringBinding that fetches a localized string based on the key and locale.
 
-Return translation for provided `key`
-
-**Description:**
-
-> - Creates 3 resource bundles for current locale based on .properties files inside of `resources/L10N/[language]` where [language] is ISO3
->name (eng, deu, ...) of language
->  - Iterate through each bundle and search for provided String `key`
->  - Returns translated String or null
-
-Return value: `String` or `null`
-
-*Usage:*
-
-```java
-String translatedString = L10N.get("hello");
-```
-
-## createShortNameBinding
+**createShortNameBinding** : Retrieves a short name binding for a Product object based on its database name.
